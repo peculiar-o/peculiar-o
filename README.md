@@ -6,7 +6,7 @@ Based in Abuja, Nigeria, I work at the intersection of law, technology and migra
 
 ## AIRA
 
-I am building **AIRA**, an AI immigration readiness and compliance navigator. AIRA helps people understand, in plain language, the rules that apply to them — including source-country requirements in Nigeria, Ghana and Kenya — and how to prepare their evidence to meet them.
+I am building **AIRA**, an AI Compliance Navigator powered by a deterministic rules engine. AIRA covers AI compliance requirements across Nigeria, Kenya, South Africa, Ghana, the EU, the UK, the US and Australia, helping organizations understand which rules apply to their AI systems and what they need to do to comply.
 
 ## Publications
 
