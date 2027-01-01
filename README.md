@@ -1,4 +1,4 @@
-# Chilaka Oluomachukwu Peculiar
+# Peculiar Oluomachukwu
 
 Nigerian-trained lawyer | AI governance and compliance | Immigration law | Builder of AIRA
 
